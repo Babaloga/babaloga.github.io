@@ -20,7 +20,7 @@ layout: default
                 <li>I have made one OR MORE game(s)</li> -->
             </ul>
         </div>
-        <div style="margin-top: 1em; padding: 1em; background-color: #000000">
+        <div style="height: 25vh; overflow-y: scroll; margin-top: 1em; padding: 1em; background-color: #000000FF">
             {% for post in site.posts %}
             <div class="blogpost-thumb-mini" id="{{ post.title }}" style="display:flex;">
                 <a href="{{ post.url }}" style="height: 100%; width: 100%; display:flex; flex-direction: row;">     
@@ -41,7 +41,7 @@ layout: default
         </div>
         <div style="align-content: start; vertical-align:top; width: auto; height: fit-content; padding: 1em; background-color: #000000">
             <h4 style="padding-top: 0pt; margin-top: 0pt; width: auto;">Evita [Not George Eltzroth]</h4>
-            <img style="object-position: top; object-fit: scale-down; height: auto; max-height: 50vh; width: auto;" src="\images\home\Evita.jpg">
+            <a href="\images\home\Evita.jpg" target="_blank"><img style="object-position: top; object-fit: scale-down; height: auto; max-height: 50vh; width: auto;" src="\images\home\Evita.jpg"></a>
         </div>
     </div>
 </div>
