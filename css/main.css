@@ -341,7 +341,38 @@ body {
     text-align-last: justify;
     font-family: Bitter;
     font-weight: bold;
+    font-size: 14pt;
     transition-duration: 1.8s;
+  }
+
+  #socials a{
+      margin: 5pt;
+  }
+
+  #social-button
+  {
+      border-style:solid;
+      border-width: 5pt;
+      background-color: #000000aa;
+      text-decoration: none;
+      width: 33%;
+      padding: 5pt;
+      /*padding-bottom: 5pt;*/
+
+      text-align: center;
+      text-align-last: center;
+      line-height: 18pt;
+      height: 20pt;
+      font-family: STV;
+      transition-duration: 0.2s;
+      transition-timing-function: ease-out;
+      color: #c184c9;
+  }
+
+  #social-button:hover
+  {
+      color:rgb(255, 186, 232);
+      transition-duration: 0.2s;
   }
 
   #soundtracks-primary
@@ -453,6 +484,61 @@ body {
   }
 
 
+  .blogpost-thumb-mini div
+  {
+    width: 100%;
+    min-width: minmax(min-content, 100%);
+    max-width: 100%;
+    background:#00000055;
+    border:1px solid white;
+    align-items: center;
+    text-align: left;
+    text-decoration: none;
+    height: 70px;
+    margin: 5px;
+    padding-left: 5pt;
+    padding-right: 5%;
+    transition-duration: 0.5s;
+    font-size: 8pt;
+    text-wrap: wrap;
+    position: relative
+  }
+
+  .blogpost-thumb-mini:hover div
+  {
+    background:#220022FF;
+  }
+
+  .blogpost-thumb-mini a
+  {
+    text-decoration: none;
+    color: white;
+  }
+
+  .blogpost-thumb-mini:hover h3
+  {
+    width: 100%;
+  }
+
+  .blogpost-thumb-mini h3
+  {
+    margin-top: 5pt;
+    width: 100%;
+    margin-bottom: 1pt;
+    line-height: normal;
+    font-size: small;
+    background: none;
+    transition-duration: 0.5s;
+  }
+
+  .blogpost-thumb-mini h4
+  {
+    width: max-content;
+    color: #d69bdf;
+    background: none;
+    position: absolute;
+    bottom: 1pt;
+  }
 
   .blogpost-thumb div
   {
@@ -502,10 +588,6 @@ body {
   .blogpost-thumb h4
   {
     width: max-content;
-  }
-
-  .blogpost-thumb h4
-  {
     color: #d69bdf;
     background: none;
   }

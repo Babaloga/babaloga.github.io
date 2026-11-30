@@ -26,15 +26,16 @@ layout: default
         <h3 style="text-align-last: justify;">>>> More&#8239;&#8239;Games</h3>
         <div id="minor-game-holder">
             <div id="minor-game">
-                <a href="https://finlay-logan.itch.io/destination-in-4-miles">
+                <a href="/games/DestinationIn4.html">
                     <img src="images\Thumbnails\DestinationIn4Miles.png" alt=""> 
                     <p>Destination in 4.0 Miles - 2026</p>
                 </a>
             </div>
-            <div id="minor-game">
-                <a href="https://finlay-logan.itch.io/save-our-summer">
+            <div id="minor-game" style="position: relative">
+                <a href="/games/SaveOurSummer.html">
                     <img src="images\Thumbnails\SaveOurSummerIcon.png" alt=""> 
                     <p>&#36;ave Our Summer - 2026</p>
+                    <div style="position: absolute; z-index: 10; top: -20pt; left: 5pt; font-size: 24pt; width: max-content;"><p style="position: relative; z-index: -1; display: inline-block; margin-left: -15pt; padding-left: 5pt; padding-right: 5pt; border: 0 solid #ff8040; border-radius: 20px; background-color: rgb(153, 106, 19); text-color: #FFFFFFFF; text-decoration: none;color: white;font-size: small;text-wrap: nowrap;">Coolmath Games<br/>Game Jam<br/>2026 Winner</p></div>
                 </a>
             </div>
             <div id="minor-game">
