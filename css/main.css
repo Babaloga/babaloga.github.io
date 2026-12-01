@@ -107,6 +107,7 @@ body {
     margin-left: auto;
     /*border: 1px solid white;*/
     z-index:1;
+    position: relative;
   }
 
   .nav img {
@@ -372,6 +373,33 @@ body {
   #social-button:hover
   {
       color:rgb(255, 186, 232);
+      transition-duration: 0.2s;
+  }
+
+  #social-button-white
+  {
+    display:block;
+    border-style:solid;
+    border-width: 2pt;
+    background-color: #000000aa;
+    text-decoration: none;
+    padding: 10pt;
+    /*padding-bottom: 5pt;*/
+
+    text-align: center;
+    text-align-last: center;
+    line-height: 18pt;
+    height: 20pt;
+    font-family: STV;
+    font-size: small;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-out;
+    color: #FFFFFF;
+  }
+
+  #social-button-white:hover
+  {
+      color:rgb(255, 237, 186);
       transition-duration: 0.2s;
   }
 
