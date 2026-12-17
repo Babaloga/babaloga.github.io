@@ -16,7 +16,7 @@ layout: default
     <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" 
     src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/1843171878&color=%235a5062&auto_play=false&hide_related=false&show_comments=false&show_user=true&show_reposts=false&show_teaser=true"></iframe>
     </div>
-    <h1 style="text-align-last: justify;" id="art">⧨ ▿ ▿ ▿ ▿ Art</h1>
+    <!--<h1 style="text-align-last: justify;" id="art">⧨ ▿ ▿ ▿ ▿ Art</h1>
     <h3>The Core Mechanics player logos</h3>
     <div id="player-logos" width = "100%">
         <div>
@@ -102,5 +102,5 @@ layout: default
             </figcaption>
         </figure>
     </div>
-</div>
+</div>-->
 <script src="" async defer></script>
