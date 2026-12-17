@@ -1,0 +1,23 @@
+current directory: Z:/Documents/Website/vendor/bundle/ruby/3.3.0/gems/json-3.3.1/ext/json/ext/generator
+C:/Ruby33-x64/bin/ruby.exe extconf.rb
+checking for whether -std=c99 is accepted as CFLAGS... yes
+checking for RUBY_TYPED_EMBEDDABLE in ruby.h... yes
+checking for ruby_xfree_sized() in ruby.h... no
+checking for x86intrin.h... yes
+creating Makefile
+
+current directory: Z:/Documents/Website/vendor/bundle/ruby/3.3.0/gems/json-3.3.1/ext/json/ext/generator
+make -j13 DESTDIR\= sitearchdir\=./.gem.20261217-45688-r6no29 sitelibdir\=./.gem.20261217-45688-r6no29 clean
+
+current directory: Z:/Documents/Website/vendor/bundle/ruby/3.3.0/gems/json-3.3.1/ext/json/ext/generator
+make -j13 DESTDIR\= sitearchdir\=./.gem.20261217-45688-r6no29 sitelibdir\=./.gem.20261217-45688-r6no29
+generating generator-x64-mingw-ucrt.def
+compiling generator.c
+linking shared-object json/ext/generator.so
+
+current directory: Z:/Documents/Website/vendor/bundle/ruby/3.3.0/gems/json-3.3.1/ext/json/ext/generator
+make -j13 DESTDIR\= sitearchdir\=./.gem.20261217-45688-r6no29 sitelibdir\=./.gem.20261217-45688-r6no29 install
+/usr/bin/install -c -m 0755 generator.so ./.gem.20261217-45688-r6no29/json/ext
+
+current directory: Z:/Documents/Website/vendor/bundle/ruby/3.3.0/gems/json-3.3.1/ext/json/ext/generator
+make DESTDIR\= sitearchdir\=./.gem.20261217-45688-r6no29 sitelibdir\=./.gem.20261217-45688-r6no29 clean
