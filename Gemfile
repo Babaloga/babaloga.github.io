@@ -9,7 +9,7 @@ source "https://rubygems.org"
 # This will help ensure the proper Jekyll version is running.
 # Happy Jekylling!
 #gem "jekyll", "~> 3.10.0"
-gem "github-pages", "232", group: :jekyll_plugins
+gem "github-pages", group: :jekyll_plugins
 
 
 # This is the default theme for new Jekyll sites. You may change this to anything you like.
@@ -36,7 +36,7 @@ end
 
 # kramdown v2 ships without the gfm parser by default. If you're using
 # kramdown v1, comment out this line.
-gem "kramdown-parser-gfm", "~> 1.1.0"
+#gem "kramdown-parser-gfm", "~> 1.1.0"
 
 # Lock `http_parser.rb` gem to `v0.6.x` on JRuby builds since newer versions of the gem
 # do not have a Java counterpart.
