@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="/css/main.css">
+        <link rel="stylesheet" href="/css/mobile.css">
+        <link rel="stylesheet" href="/css/games.css">
+        <link rel="stylesheet" href="/css/solarized-dark.css">
+        <script src="/js/blogThumbnailDisplay.js" type="module"></script> 
+        <script src="/js/freezeframe.min.js"></script>
+        <script
+            src="https://app.rybbit.io/api/script.js"
+            data-site-id="e3c222a23625"
+            defer
+        ></script>
+    </head>
+    <body>
+        <span class="dot" style="left: 25em; top: 10.3em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 40em; top: 12em;"></span>
+        <span class="dot" style="left: 80em; top: 8em;"></span>
+        <span class="dot" style="left: 33em; top: 12.5em;"></span>
+        <span class="dot" style="left: 16em; top: 3em;"></span>
+        <span class="dot" style="left: 74em; top: 6em;"></span>
+        <span class="dot" style="left: 27em; top: 2em;"></span>
+        <span class="dot" style="left: 38em; top: 9em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 122em; top: 11em;"></span>
+        <span class="dot" style="left: 149em; top: 4em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 127em; top: 14em;"></span>
+        <span class="dot" style="left: 83em; top: 12.3em;"></span>
+        <span class="dot" style="left: 102em; top: 11em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 50em; top: 15em;"></span>
+        <span class="dot" style="left: 41em; top: 16em;"></span>
+        <span class="dot" style="left: 120em; top: 11.5em;"></span>
+        <span class="dot" style="left: 12em; top: 10em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 26em; top: 12.2em;"></span>
+        <span class="dot" style="left: 48em; top: 8em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 54em; top: 12.5em;"></span>
+        <span class="dot" style="left: 49em; top: 3em;"></span>
+        <span class="dot" style="left: 24em; top: 6em;"></span>
+        <span class="dot" style="left: 90em; top: 2em;"></span>
+        <span class="dot" style="left: 87em; top: 9em;"></span>
+        <span class="dot" style="left: 167em; top: 11.8em;"></span>
+        <span class="dot" style="left: 129em; top: 4em;"></span>
+        <span class="dot" style="left: 177em; top: 14em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 143em; top: 12em;"></span>
+        <span class="dot" style="left: 91em; top: 11.2em;"></span>
+        <span class="dot" style="left: 65em; top: 15em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 141em; top: 16em;"></span>
+        <span class="dot" style="left: 108em; top: 11.5em;"></span>
+        <header-component>
+            <div class = "void">
+                <div class="nav">
+                <a href="/index.html"><img src="/images/Heart.png" alt="An anatomical heart made of computer cables"></a>
+                    <div id="nav-header">
+                        <h2>George Eltzroth</h2>
+                        <h3>Babaloga</h3>
+                    </div>
+                    <menu>
+                        <!-- <a href="/index.html">
+                            ◧&#8239; Home &#8239;◨
+                        </a> -->
+                        <a href="/games">
+                            ◭&#8239; Games &#8239;◮
+                        </a>
+                        <a href="/other">
+                            ◧&#8239; Music &#8239;◨
+                        </a>
+                        <a href="/blog">
+                            ◐&#8239; Blog &#8239;◑
+                        </a>
+                    </menu>
+                </div>
+            </div>
+        </header-component>
+        <div class="content" style="display:inline-block;">
+            <div class="blogpost" id="">
+    <h2></h2>
+    <h4>December 2, 2023</h4>
+    
+    
+    <div id="blog-nav">
+        
+            <a href="/posts/2023-12-11-Blaseball_Gifs/" style="margin-left: 0px; margin-right: auto;"><h3>&lt;&lt;&lt;next</h3></a>
+        
+
+        
+            <a href="/posts/2020-08-20-LIDAR_3/"style="margin-right: 0px; margin-left: auto;"><h3>prev&gt;&gt;&gt;</h3></a>
+        
+    </div>
+    <p><img src="/images/blog%20images/Pancakes/Pancakes1.png" alt="Discord Screenshot. George: Ok so there's pancakes in one of the mods, and they work like cakes, you place them in the world to eat them, and unlike cakes they stack up. hacceuee: I love cakes because they're the one vanilla food designed to share. It's so cute. George: So what I'm gonna do, as an elaboration on my failed rice delivery system is make a pancake machine and program a computercraft turtle to distribute them. Maybe randomly, maybe it'll seek out players and just place a stack in front of them. Idk yet."></p>
+<h3>The Plan</h3>
+<p>An autonomous robot placing pancakes in the world to confuse and delight other players on the server.</p>
+<h3>Design Goals</h3>
+<ul>
+<li>The placement of pancakes is fully procedural</li>
+<li>Placement patterns are unique, reacting to their position in the world and/or the terrain</li>
+<li>The patterns are obvious but not disruptive</li>
+<li>Patterns don't take so long to place that the robot risks being discovered while placing them</li>
+</ul>
+<h3>Ideation</h3>
+<p><img src="/images/blog%20images/Pancakes/Pancakes2.png" alt="Various shapes and arrangements of pancake spirals in a flat minecraft world"></p>
+<p>To begin with, I manually placed patterns based on various mathematical formulas, including Fibonacci spirals, simple arithmetic sequences, and more. Eventually I moved my experimentation to Lua, programming behaviors into the turtle and seeing what emerged.</p>
+<p><img src="/images/blog%20images/Pancakes/Pancakes2andHalf.png" alt="Lua code"></p>
+<p>In this experiment the robot moved in a simple spiral, placing an amount of pancakes at each square equivalent to the sum of the x, y, and z coordinates mod 8. It created an interesting procedural ridge structure, evocative of a sawblade or tooth whorl, that I decided to move forward with.</p>
+<p><img src="/images/blog%20images/Pancakes/Pancakes4.png" alt="A ridged pancake spiral"></p>
+<h3>Execution</h3>
+<p>I introduced a few more procedural variables to the process, such as the maximum number of pancakes the robot would place. It would build the spiral until it ran out of pancakes, so a flatter spiral also meant a wider one, leading to more variation in the final shapes of different spirals.</p>
+<p>The robot would also turn early when it encountered an obstacle, allowing spirals to overlap themselves and bend around the surrounding landscape.</p>
+<p>The first pancake spiral in the live server ended up being on flat ground, making for a very simple first example.
+<img src="/images/blog%20images/Pancakes/Pancakes5.png" alt="A pancake spiral seen from far above"></p>
+<h3>Function Overview</h3>
+<p>The final bot would start at a home base and monitor its onboard fuel and pancake supplies. Once it was full, it would randomly select target coordinates. Initially this was random within a range, but that resulted in about half of the spirals appearing in the oceans. To make the output more interesting, I defined regions around landmasses, and had the bot select a random position from within one of those regions.</p>
+<p>Once a location is selected, the bot flies straight upward until it reaches its cruising altitude of 200 blocks, flies to its destination coordinates, then flies straight downward until it detects a block beneath itself.</p>
+<p>At this point it switches into spiral mode, executing a procedural pattern of moving, placing, and turning left until it has run out of pancakes to place, at which point it will ascend back to cruising altitude and return home to repeat the process.</p>
+<h3>Code</h3>
+<p>Below is the Lua code that makes the system work.</p>
+<p>This is the file <code>startup.lua</code>, which runs when the system first starts. It begins by checking for a redstone input on the left side of the bot. This was my way of bypassing the recovery programming when I had to manually retrieve the robot and place it back at home base.</p>
+<p>The rest of this file is the recovery program. The bot knew its starting position, and would update its position and facing in a file every time it moved so that if the server crashed the bot would not become stranded in the sky somewhere. I made this change after the second time I had to manually track down the bot from the sparse position logs it had initially. Many of the changes I made over the span of this project were in the interest of keeping track of the bot.</p>
+<pre class="language-lua"><code class="language-lua"><span class="token keyword">if</span> redstone<span class="token punctuation">.</span><span class="token function">getInput</span><span class="token punctuation">(</span><span class="token string">"left"</span><span class="token punctuation">)</span> 
+<span class="token keyword">then</span>
+    <span class="token keyword">return</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">if</span> <span class="token keyword">not</span> fs<span class="token punctuation">.</span><span class="token function">exists</span><span class="token punctuation">(</span><span class="token string">"state.file"</span><span class="token punctuation">)</span> 
+<span class="token keyword">then</span>
+    <span class="token function">print</span><span class="token punctuation">(</span><span class="token string">"No Recovery File Found"</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">local</span> state <span class="token operator">=</span> fs<span class="token punctuation">.</span><span class="token function">open</span><span class="token punctuation">(</span><span class="token string">"state.file"</span><span class="token punctuation">,</span><span class="token string">"r"</span><span class="token punctuation">)</span>
+<span class="token keyword">local</span> recoveryState <span class="token operator">=</span> state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+
+<span class="token keyword">if</span> recoveryState <span class="token operator">==</span> <span class="token keyword">nil</span>
+<span class="token keyword">then</span>
+<span class="token keyword">local</span> modem <span class="token operator">=</span> peripheral<span class="token punctuation">.</span><span class="token function">find</span><span class="token punctuation">(</span><span class="token string">"modem"</span><span class="token punctuation">)</span> <span class="token keyword">or</span> <span class="token function">error</span><span class="token punctuation">(</span><span class="token string">"No modem attached"</span><span class="token punctuation">,</span> <span class="token number">0</span><span class="token punctuation">)</span>
+<span class="token keyword">local</span> broadcastChannel <span class="token operator">=</span> <span class="token number">98</span>
+    <span class="token keyword">while</span> <span class="token keyword">true</span>
+    <span class="token keyword">do</span>
+        modem<span class="token punctuation">.</span><span class="token function">transmit</span><span class="token punctuation">(</span>broadcastChannel<span class="token punctuation">,</span> broadcastChannel<span class="token punctuation">,</span> <span class="token string">"RECOVERY PING: Error has occurred"</span><span class="token punctuation">)</span>
+        <span class="token function">sleep</span><span class="token punctuation">(</span><span class="token number">2</span><span class="token punctuation">)</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token comment">--Establish position and facing</span>
+os<span class="token punctuation">.</span><span class="token function">loadAPI</span><span class="token punctuation">(</span><span class="token string">"GoToCoords.lua"</span><span class="token punctuation">)</span>
+
+<span class="token keyword">local</span> X <span class="token operator">=</span> <span class="token function">tonumber</span><span class="token punctuation">(</span>state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+<span class="token keyword">local</span> Y <span class="token operator">=</span> <span class="token function">tonumber</span><span class="token punctuation">(</span>state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+<span class="token keyword">local</span> Z <span class="token operator">=</span> <span class="token function">tonumber</span><span class="token punctuation">(</span>state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+<span class="token keyword">local</span> facing <span class="token operator">=</span> <span class="token function">tonumber</span><span class="token punctuation">(</span>state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+
+<span class="token function">print</span><span class="token punctuation">(</span>X<span class="token punctuation">)</span>
+<span class="token function">print</span><span class="token punctuation">(</span>Y<span class="token punctuation">)</span>
+<span class="token function">print</span><span class="token punctuation">(</span>Z<span class="token punctuation">)</span>
+<span class="token function">print</span><span class="token punctuation">(</span>facing<span class="token punctuation">)</span>
+
+GoToCoords<span class="token punctuation">.</span><span class="token function">Recover</span><span class="token punctuation">(</span>X<span class="token punctuation">,</span> Y<span class="token punctuation">,</span> Z<span class="token punctuation">,</span> facing<span class="token punctuation">)</span>
+
+<span class="token function">print</span><span class="token punctuation">(</span>recoveryState<span class="token punctuation">)</span>
+                
+<span class="token keyword">local</span> log <span class="token operator">=</span> fs<span class="token punctuation">.</span><span class="token function">open</span><span class="token punctuation">(</span><span class="token string">"interruptionEvents.file"</span><span class="token punctuation">,</span> <span class="token string">"a"</span><span class="token punctuation">)</span>
+
+<span class="token keyword">if</span> recoveryState <span class="token operator">==</span> <span class="token string">"Outbound"</span>
+<span class="token keyword">then</span>
+    log<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>os<span class="token punctuation">.</span><span class="token function">date</span><span class="token punctuation">(</span><span class="token string">"%D"</span><span class="token punctuation">)</span> <span class="token operator">..</span> <span class="token string">" "</span> <span class="token operator">..</span> textutils<span class="token punctuation">.</span><span class="token function">formatTime</span><span class="token punctuation">(</span>os<span class="token punctuation">.</span><span class="token function">time</span><span class="token punctuation">(</span><span class="token string">"local"</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token operator">..</span> <span class="token string">" | "</span> <span class="token operator">..</span> string<span class="token punctuation">.</span><span class="token function">format</span><span class="token punctuation">(</span><span class="token string">"[%d, %d, %d] Facing: %d, %s"</span><span class="token punctuation">,</span> X<span class="token punctuation">,</span>Y<span class="token punctuation">,</span>Z<span class="token punctuation">,</span> facing<span class="token punctuation">,</span> recoveryState<span class="token punctuation">)</span><span class="token punctuation">)</span>
+    log<span class="token punctuation">.</span><span class="token function">close</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">local</span> GoalX <span class="token operator">=</span> <span class="token function">tonumber</span><span class="token punctuation">(</span>state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+        <span class="token keyword">local</span> GoalZ <span class="token operator">=</span> <span class="token function">tonumber</span><span class="token punctuation">(</span>state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+        shell<span class="token punctuation">.</span><span class="token function">run</span><span class="token punctuation">(</span><span class="token string">"Pancakes"</span><span class="token punctuation">,</span> <span class="token string">"Outbound"</span><span class="token punctuation">,</span> GoalX<span class="token punctuation">,</span> GoalZ<span class="token punctuation">)</span>
+<span class="token keyword">elseif</span> recoveryState <span class="token operator">==</span> <span class="token string">"Printing"</span>
+<span class="token keyword">then</span>
+    log<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>os<span class="token punctuation">.</span><span class="token function">date</span><span class="token punctuation">(</span><span class="token string">"%D"</span><span class="token punctuation">)</span> <span class="token operator">..</span> <span class="token string">" "</span> <span class="token operator">..</span> textutils<span class="token punctuation">.</span><span class="token function">formatTime</span><span class="token punctuation">(</span>os<span class="token punctuation">.</span><span class="token function">time</span><span class="token punctuation">(</span><span class="token string">"local"</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token operator">..</span> <span class="token string">" | "</span> <span class="token operator">..</span> string<span class="token punctuation">.</span><span class="token function">format</span><span class="token punctuation">(</span><span class="token string">"[%d, %d, %d] Facing: %d, %s"</span><span class="token punctuation">,</span> X<span class="token punctuation">,</span>Y<span class="token punctuation">,</span>Z<span class="token punctuation">,</span> facing<span class="token punctuation">,</span> recoveryState<span class="token punctuation">)</span><span class="token punctuation">)</span>
+    log<span class="token punctuation">.</span><span class="token function">close</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">local</span> counter <span class="token operator">=</span> <span class="token function">tonumber</span><span class="token punctuation">(</span>state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+        <span class="token keyword">local</span> clockwise <span class="token operator">=</span> state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">local</span> amplitude <span class="token operator">=</span> <span class="token function">tonumber</span><span class="token punctuation">(</span>state<span class="token punctuation">.</span><span class="token function">readLine</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+        shell<span class="token punctuation">.</span><span class="token function">run</span><span class="token punctuation">(</span><span class="token string">"Pancakes"</span><span class="token punctuation">,</span> <span class="token string">"Printing"</span><span class="token punctuation">,</span> counter<span class="token punctuation">,</span> clockwise<span class="token punctuation">,</span> amplitude<span class="token punctuation">)</span>
+<span class="token keyword">elseif</span> recoveryState <span class="token operator">==</span> <span class="token string">"Homebound"</span>
+<span class="token keyword">then</span>
+    log<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>os<span class="token punctuation">.</span><span class="token function">date</span><span class="token punctuation">(</span><span class="token string">"%D"</span><span class="token punctuation">)</span> <span class="token operator">..</span> <span class="token string">" "</span> <span class="token operator">..</span> textutils<span class="token punctuation">.</span><span class="token function">formatTime</span><span class="token punctuation">(</span>os<span class="token punctuation">.</span><span class="token function">time</span><span class="token punctuation">(</span><span class="token string">"local"</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token operator">..</span> <span class="token string">" | "</span> <span class="token operator">..</span> string<span class="token punctuation">.</span><span class="token function">format</span><span class="token punctuation">(</span><span class="token string">"[%d, %d, %d] Facing: %d, %s"</span><span class="token punctuation">,</span> X<span class="token punctuation">,</span>Y<span class="token punctuation">,</span>Z<span class="token punctuation">,</span> facing<span class="token punctuation">,</span> recoveryState<span class="token punctuation">)</span><span class="token punctuation">)</span>
+    log<span class="token punctuation">.</span><span class="token function">close</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        shell<span class="token punctuation">.</span><span class="token function">run</span><span class="token punctuation">(</span><span class="token string">"Pancakes"</span><span class="token punctuation">,</span> <span class="token string">"Homebound"</span><span class="token punctuation">)</span>
+<span class="token keyword">else</span>
+    shell<span class="token punctuation">.</span><span class="token function">run</span><span class="token punctuation">(</span><span class="token string">"Pancakes"</span><span class="token punctuation">)</span>
+<span class="token keyword">end</span>
+</code></pre>
+<p>Below is the movement code, <code>GoToCoords.lua</code>. The bot has no way of determining its location aside from remembering where it started and keeping track of its movements.
+Aside from movement this file also contains the functions that would communicate the bot's position and state to my hand terminal, as well as the stuck recovery function <code>SpiralSearch</code>, which aimed to resolve situations where the robot would wander into a cave or under a dense tree canopy while placing its spiral.</p>
+<p>The spiral search function didn't cover 100% of cases where the robot got stuck. If the robot got stuck in the high point of a ceiling it would need to be recovered manually. I considered having the bot record every movement so that it could retrace its steps if it got stuck, but that would be an imperfect solution because the bot was capable of closing routes off by placing pancakes, and spiral search alone made it rare that the robot needed to be manually retrieved anyway.</p>
+<pre class="language-lua"><code class="language-lua"><span class="token function">print</span><span class="token punctuation">(</span><span class="token string">"Going Now"</span><span class="token punctuation">)</span>
+
+<span class="token comment">-- Facing: 1 = -Z, 2 = +X, 3 = +Z, 4 = -X</span>
+
+<span class="token keyword">local</span> args <span class="token operator">=</span> <span class="token punctuation">{</span><span class="token punctuation">...</span><span class="token punctuation">}</span>
+
+<span class="token keyword">local</span> HomeX <span class="token operator">=</span> <span class="token number">253</span>
+<span class="token keyword">local</span> HomeZ <span class="token operator">=</span> <span class="token number">163</span>
+<span class="token keyword">local</span> HomeY <span class="token operator">=</span> <span class="token number">30</span>
+
+<span class="token keyword">local</span> X <span class="token operator">=</span> HomeX
+<span class="token keyword">local</span> Z <span class="token operator">=</span> HomeZ
+<span class="token keyword">local</span> Y <span class="token operator">=</span> HomeY
+
+<span class="token keyword">local</span> facing <span class="token operator">=</span> <span class="token number">3</span>
+
+<span class="token keyword">local</span> GoalX
+<span class="token keyword">local</span> GoalZ
+
+currentPhase <span class="token operator">=</span> <span class="token string">"test"</span>
+counter <span class="token operator">=</span> <span class="token number">0</span>
+clockwise <span class="token operator">=</span> <span class="token keyword">true</span>
+amplitude <span class="token operator">=</span> <span class="token number">8</span>
+
+modem <span class="token operator">=</span> peripheral<span class="token punctuation">.</span><span class="token function">find</span><span class="token punctuation">(</span><span class="token string">"modem"</span><span class="token punctuation">)</span> <span class="token keyword">or</span> <span class="token function">error</span><span class="token punctuation">(</span><span class="token string">"No modem attached"</span><span class="token punctuation">,</span> <span class="token number">0</span><span class="token punctuation">)</span>
+<span class="token keyword">local</span> broadcastChannel <span class="token operator">=</span> <span class="token number">98</span>
+
+<span class="token keyword">function</span> <span class="token function">SetPhase</span><span class="token punctuation">(</span>inPhase<span class="token punctuation">)</span>
+    currentPhase <span class="token operator">=</span> inPhase
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">SetCounter</span><span class="token punctuation">(</span>inCounter<span class="token punctuation">,</span> inClockwise<span class="token punctuation">,</span> inAmplitude<span class="token punctuation">)</span>
+    counter <span class="token operator">=</span> inCounter
+    clockwise <span class="token operator">=</span> inClockwise
+    amplitude <span class="token operator">=</span> inAmplitude
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">Recover</span><span class="token punctuation">(</span>reX<span class="token punctuation">,</span> reY<span class="token punctuation">,</span> reZ<span class="token punctuation">,</span> reFacing<span class="token punctuation">)</span>
+    X <span class="token operator">=</span> reX
+    Y <span class="token operator">=</span> reY
+    Z <span class="token operator">=</span> reZ
+    facing <span class="token operator">=</span> reFacing
+<span class="token keyword">end</span>
+
+<span class="token keyword">local</span> <span class="token keyword">function</span> <span class="token function">SaveState</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">local</span> state <span class="token operator">=</span> fs<span class="token punctuation">.</span><span class="token function">open</span><span class="token punctuation">(</span><span class="token string">"state.file"</span><span class="token punctuation">,</span> <span class="token string">"w"</span><span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>currentPhase<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>X<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>Y<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>Z<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>facing<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>GoalX<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>GoalZ<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>counter<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>clockwise<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">writeLine</span><span class="token punctuation">(</span>amplitude<span class="token punctuation">)</span>
+    state<span class="token punctuation">.</span><span class="token function">close</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    turtle<span class="token punctuation">.</span><span class="token function">turnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    facing <span class="token operator">=</span> facing <span class="token operator">-</span> <span class="token number">1</span>
+    <span class="token keyword">if</span> facing <span class="token operator">==</span> <span class="token number">0</span> <span class="token keyword">then</span>
+        facing <span class="token operator">=</span> <span class="token number">4</span>
+    <span class="token keyword">end</span>
+    <span class="token function">SaveState</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">TurnRight</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    turtle<span class="token punctuation">.</span><span class="token function">turnRight</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    facing <span class="token operator">=</span> facing <span class="token operator">+</span> <span class="token number">1</span>
+    <span class="token keyword">if</span> facing <span class="token operator">==</span> <span class="token number">5</span> <span class="token keyword">then</span>
+        facing <span class="token operator">=</span> <span class="token number">1</span>
+    <span class="token keyword">end</span>
+    <span class="token function">SaveState</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">FaceNorth</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">if</span> facing <span class="token operator">==</span> <span class="token number">1</span> <span class="token keyword">then</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">2</span> <span class="token keyword">then</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">3</span> <span class="token keyword">then</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">else</span>
+        <span class="token function">TurnRight</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">FaceEast</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">if</span> facing <span class="token operator">==</span> <span class="token number">2</span> <span class="token keyword">then</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">3</span> <span class="token keyword">then</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">4</span> <span class="token keyword">then</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">else</span>
+        <span class="token function">TurnRight</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">FaceSouth</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">if</span> facing <span class="token operator">==</span> <span class="token number">3</span> <span class="token keyword">then</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">4</span> <span class="token keyword">then</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">1</span> <span class="token keyword">then</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">else</span>
+        <span class="token function">TurnRight</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">FaceWest</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">if</span> facing <span class="token operator">==</span> <span class="token number">4</span> <span class="token keyword">then</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">1</span> <span class="token keyword">then</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">2</span> <span class="token keyword">then</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token function">TurnLeft</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">else</span>
+        <span class="token function">TurnRight</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">local</span> <span class="token keyword">function</span> <span class="token function">OutOfFuel</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">while</span> <span class="token keyword">true</span> <span class="token keyword">do</span>
+        modem<span class="token punctuation">.</span><span class="token function">transmit</span><span class="token punctuation">(</span>broadcastChannel<span class="token punctuation">,</span> broadcastChannel<span class="token punctuation">,</span> <span class="token string">"OUT OF FUEL: "</span> <span class="token operator">..</span> X <span class="token operator">..</span> <span class="token string">", "</span> <span class="token operator">..</span> Y <span class="token operator">..</span> <span class="token string">", "</span> <span class="token operator">..</span> Z<span class="token punctuation">)</span>
+        <span class="token function">sleep</span><span class="token punctuation">(</span><span class="token number">10</span><span class="token punctuation">)</span>
+    <span class="token keyword">end</span>
+    <span class="token keyword">return</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">local</span> <span class="token keyword">function</span> <span class="token function">AtHome</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> <span class="token punctuation">(</span>X <span class="token operator">==</span> HomeX<span class="token punctuation">)</span> <span class="token keyword">and</span> <span class="token punctuation">(</span>Z <span class="token operator">==</span> HomeZ<span class="token punctuation">)</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">GoTo</span><span class="token punctuation">(</span>inGoalX<span class="token punctuation">,</span> inGoalZ<span class="token punctuation">)</span>
+    GoalX <span class="token operator">=</span> inGoalX
+    GoalZ <span class="token operator">=</span> inGoalZ
+
+    <span class="token keyword">if</span> X <span class="token operator">~=</span> GoalX <span class="token keyword">or</span> Z <span class="token operator">~=</span> GoalZ <span class="token keyword">then</span>
+	
+	<span class="token keyword">if</span> <span class="token function">AtHome</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+	<span class="token keyword">then</span>
+	    modem<span class="token punctuation">.</span><span class="token function">transmit</span><span class="token punctuation">(</span>broadcastChannel<span class="token punctuation">,</span> broadcastChannel<span class="token punctuation">,</span> <span class="token string">"Open"</span><span class="token punctuation">)</span>
+	<span class="token keyword">end</span>
+
+        <span class="token keyword">while</span> Y <span class="token operator">&lt;</span> <span class="token number">200</span> <span class="token keyword">do</span>
+            <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">getFuelLevel</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">==</span> <span class="token number">0</span> <span class="token keyword">then</span>
+                <span class="token function">OutOfFuel</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+            <span class="token keyword">end</span>
+            <span class="token keyword">if</span> <span class="token keyword">not</span> <span class="token function">MoveUp</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+                <span class="token function">SpiralSearch</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+            <span class="token keyword">end</span>
+        <span class="token keyword">end</span>
+
+	<span class="token keyword">if</span> <span class="token function">AtHome</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+	<span class="token keyword">then</span>
+	    modem<span class="token punctuation">.</span><span class="token function">transmit</span><span class="token punctuation">(</span>broadcastChannel<span class="token punctuation">,</span> broadcastChannel<span class="token punctuation">,</span> <span class="token string">"Close"</span><span class="token punctuation">)</span>
+	<span class="token keyword">end</span>
+
+        <span class="token keyword">if</span> GoalX <span class="token operator">></span> X <span class="token keyword">then</span>
+            <span class="token keyword">while</span> X <span class="token operator">&lt;</span> GoalX <span class="token keyword">do</span>
+                <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">getFuelLevel</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">==</span> <span class="token number">0</span> <span class="token keyword">then</span>
+                    <span class="token function">OutOfFuel</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+                <span class="token keyword">end</span>
+                <span class="token keyword">if</span> <span class="token keyword">not</span> <span class="token function">MoveEast</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+                    <span class="token function">MoveUp</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+                <span class="token keyword">end</span>
+            <span class="token keyword">end</span>
+        <span class="token keyword">elseif</span> GoalX <span class="token operator">&lt;</span> X <span class="token keyword">then</span>
+            <span class="token keyword">while</span> X <span class="token operator">></span> GoalX <span class="token keyword">do</span>
+                <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">getFuelLevel</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">==</span> <span class="token number">0</span> <span class="token keyword">then</span>
+                    <span class="token function">OutOfFuel</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+                <span class="token keyword">end</span>
+
+                <span class="token keyword">if</span> <span class="token keyword">not</span> <span class="token function">MoveWest</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+                    <span class="token function">MoveUp</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+                <span class="token keyword">end</span>
+            <span class="token keyword">end</span>
+        <span class="token keyword">end</span>
+
+        <span class="token keyword">if</span> GoalZ <span class="token operator">></span> Z <span class="token keyword">then</span>
+            <span class="token keyword">while</span> Z <span class="token operator">&lt;</span> GoalZ <span class="token keyword">do</span>
+                <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">getFuelLevel</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">==</span> <span class="token number">0</span> <span class="token keyword">then</span>
+                    <span class="token function">OutOfFuel</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+                <span class="token keyword">end</span>
+                <span class="token keyword">if</span> <span class="token keyword">not</span> <span class="token function">MoveSouth</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+                    <span class="token function">MoveUp</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+                <span class="token keyword">end</span>
+            <span class="token keyword">end</span>
+        <span class="token keyword">elseif</span> GoalZ <span class="token operator">&lt;</span> Z <span class="token keyword">then</span>
+            <span class="token keyword">while</span> Z <span class="token operator">></span> GoalZ <span class="token keyword">do</span>
+                <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">getFuelLevel</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">==</span> <span class="token number">0</span> <span class="token keyword">then</span>
+                    <span class="token function">OutOfFuel</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+                <span class="token keyword">end</span>
+                <span class="token keyword">if</span> <span class="token keyword">not</span> <span class="token function">MoveNorth</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+                    <span class="token function">MoveUp</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+                <span class="token keyword">end</span>
+            <span class="token keyword">end</span>
+        <span class="token keyword">end</span>
+
+	<span class="token keyword">if</span> <span class="token function">AtHome</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+	<span class="token keyword">then</span>
+	    modem<span class="token punctuation">.</span><span class="token function">transmit</span><span class="token punctuation">(</span>broadcastChannel<span class="token punctuation">,</span> broadcastChannel<span class="token punctuation">,</span> <span class="token string">"Open"</span><span class="token punctuation">)</span>
+	<span class="token keyword">end</span>
+
+        <span class="token keyword">while</span> <span class="token keyword">true</span> <span class="token keyword">do</span>
+            <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">getFuelLevel</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token operator">==</span> <span class="token number">0</span> <span class="token keyword">then</span>
+                <span class="token function">OutOfFuel</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+                <span class="token keyword">return</span>
+            <span class="token keyword">end</span>
+
+            <span class="token keyword">if</span> <span class="token keyword">not</span> <span class="token function">MoveDown</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+                <span class="token keyword">break</span>
+            <span class="token keyword">end</span>
+
+        <span class="token keyword">end</span>
+
+	<span class="token keyword">if</span> <span class="token function">AtHome</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+	<span class="token keyword">then</span>
+	    modem<span class="token punctuation">.</span><span class="token function">transmit</span><span class="token punctuation">(</span>broadcastChannel<span class="token punctuation">,</span> broadcastChannel<span class="token punctuation">,</span> <span class="token string">"Close"</span><span class="token punctuation">)</span>
+	<span class="token keyword">end</span>
+
+        <span class="token keyword">return</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">SpiralSearch</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">local</span> escapeCounter <span class="token operator">=</span> <span class="token number">1</span>
+    <span class="token keyword">while</span> turtle<span class="token punctuation">.</span><span class="token function">detectUp</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">do</span>
+        <span class="token keyword">for</span> i <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">,</span> escapeCounter <span class="token keyword">do</span>
+            <span class="token keyword">if</span> <span class="token keyword">not</span> <span class="token function">MoveForward</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+		<span class="token comment">--TurnRight()</span>
+		<span class="token comment">--TurnRight()</span>
+
+                <span class="token keyword">break</span>
+            <span class="token keyword">elseif</span> <span class="token keyword">not</span> turtle<span class="token punctuation">.</span><span class="token function">detectUp</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+                <span class="token keyword">return</span>
+            <span class="token keyword">end</span>
+        <span class="token keyword">end</span>
+        <span class="token function">TurnRight</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">for</span> i <span class="token operator">=</span> <span class="token number">0</span><span class="token punctuation">,</span> escapeCounter <span class="token keyword">do</span>
+            <span class="token keyword">if</span> <span class="token keyword">not</span> <span class="token function">MoveForward</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+		<span class="token comment">--TurnRight()</span>
+		<span class="token comment">--TurnRight()</span>
+                <span class="token keyword">break</span>
+            <span class="token keyword">elseif</span> <span class="token keyword">not</span> turtle<span class="token punctuation">.</span><span class="token function">detectUp</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+                <span class="token keyword">return</span>
+            <span class="token keyword">end</span>
+        <span class="token keyword">end</span>
+        escapeCounter <span class="token operator">=</span> escapeCounter <span class="token operator">+</span> <span class="token number">1</span>
+        <span class="token function">TurnRight</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">MoveNorth</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token function">FaceNorth</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> <span class="token function">MoveForward</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">MoveEast</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token function">FaceEast</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> <span class="token function">MoveForward</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">MoveSouth</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token function">FaceSouth</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> <span class="token function">MoveForward</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">MoveWest</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token function">FaceWest</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> <span class="token function">MoveForward</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">MoveForward</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    modem<span class="token punctuation">.</span><span class="token function">transmit</span><span class="token punctuation">(</span>broadcastChannel<span class="token punctuation">,</span> broadcastChannel<span class="token punctuation">,</span> <span class="token string">"Current Position: "</span> <span class="token operator">..</span> X <span class="token operator">..</span> <span class="token string">", "</span> <span class="token operator">..</span> Y <span class="token operator">..</span> <span class="token string">", "</span> <span class="token operator">..</span> Z<span class="token punctuation">)</span>
+    <span class="token keyword">if</span> facing <span class="token operator">==</span> <span class="token number">1</span> <span class="token keyword">then</span>
+        <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">forward</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+            Z <span class="token operator">=</span> Z <span class="token operator">-</span> <span class="token number">1</span>
+            <span class="token function">SaveState</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+            <span class="token keyword">return</span> <span class="token keyword">true</span>
+        <span class="token keyword">else</span>
+            <span class="token keyword">return</span> <span class="token keyword">false</span>
+        <span class="token keyword">end</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">2</span> <span class="token keyword">then</span>
+        <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">forward</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+            X <span class="token operator">=</span> X <span class="token operator">+</span> <span class="token number">1</span>
+            <span class="token function">SaveState</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+            <span class="token keyword">return</span> <span class="token keyword">true</span>
+        <span class="token keyword">else</span>
+            <span class="token keyword">return</span> <span class="token keyword">false</span>
+        <span class="token keyword">end</span>
+    <span class="token keyword">elseif</span> facing <span class="token operator">==</span> <span class="token number">3</span> <span class="token keyword">then</span>
+        <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">forward</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+            Z <span class="token operator">=</span> Z <span class="token operator">+</span> <span class="token number">1</span>
+            <span class="token function">SaveState</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+            <span class="token keyword">return</span> <span class="token keyword">true</span>
+        <span class="token keyword">else</span>
+            <span class="token keyword">return</span> <span class="token keyword">false</span>
+        <span class="token keyword">end</span>
+    <span class="token keyword">else</span>
+        <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">forward</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+            X <span class="token operator">=</span> X <span class="token operator">-</span> <span class="token number">1</span>
+            <span class="token function">SaveState</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+            <span class="token keyword">return</span> <span class="token keyword">true</span>
+        <span class="token keyword">else</span>
+            <span class="token keyword">return</span> <span class="token keyword">false</span>
+        <span class="token keyword">end</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">MoveUp</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    modem<span class="token punctuation">.</span><span class="token function">transmit</span><span class="token punctuation">(</span>broadcastChannel<span class="token punctuation">,</span> broadcastChannel<span class="token punctuation">,</span> <span class="token string">"Current Position: "</span> <span class="token operator">..</span> X <span class="token operator">..</span> <span class="token string">", "</span> <span class="token operator">..</span> Y <span class="token operator">..</span> <span class="token string">", "</span> <span class="token operator">..</span> Z<span class="token punctuation">)</span>
+    <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">up</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+        Y <span class="token operator">=</span> Y <span class="token operator">+</span> <span class="token number">1</span>
+        <span class="token function">SaveState</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span> <span class="token keyword">true</span>
+    <span class="token keyword">else</span>
+        <span class="token keyword">return</span> <span class="token keyword">false</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">MoveDown</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    modem<span class="token punctuation">.</span><span class="token function">transmit</span><span class="token punctuation">(</span>broadcastChannel<span class="token punctuation">,</span> broadcastChannel<span class="token punctuation">,</span> <span class="token string">"Current Position: "</span> <span class="token operator">..</span> X <span class="token operator">..</span> <span class="token string">", "</span> <span class="token operator">..</span> Y <span class="token operator">..</span> <span class="token string">", "</span> <span class="token operator">..</span> Z<span class="token punctuation">)</span>
+    <span class="token keyword">if</span> turtle<span class="token punctuation">.</span><span class="token function">down</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token keyword">then</span>
+        Y <span class="token operator">=</span> Y <span class="token operator">-</span> <span class="token number">1</span>
+        <span class="token function">SaveState</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+        <span class="token keyword">return</span> <span class="token keyword">true</span>
+    <span class="token keyword">else</span>
+        <span class="token keyword">return</span> <span class="token keyword">false</span>
+    <span class="token keyword">end</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">IsLoaded</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> <span class="token keyword">true</span>
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">GetX</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> X
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">GetY</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> Y
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">GetZ</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> Z
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">GetHomeX</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> HomeX
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">GetHomeY</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> HomeY
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">GetHomeZ</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> HomeZ
+<span class="token keyword">end</span>
+
+<span class="token keyword">function</span> <span class="token function">GetFacing</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token keyword">return</span> facing
+<span class="token keyword">end</span>
+
+<span class="token comment">--[[
+if args[1] == "Recovery" then
+    for i,v in ipairs(args) do print(i .. " " .. v) end
+    X = tonumber(args[2])
+    Y = tonumber(args[3])
+    Z = tonumber(args[4])
+    facing = tonumber(args[5])
+    local GoalX = tonumber(args[6])
+    local GoalZ = tonumber(args[7])
+    
+    print(X)
+    print(Y)
+    print(Z)
+    print(facing)
+    print(GoalX)
+    print(GoalZ)
+    sleep(10)
+    GoTo(GoalX, GoalZ)
+end
+--]]</span>
+<span class="token keyword">function</span> <span class="token function">GoHome</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+    <span class="token function">GoTo</span><span class="token punctuation">(</span>HomeX<span class="token punctuation">,</span> HomeZ<span class="token punctuation">)</span>
+    <span class="token function">FaceSouth</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+<span class="token keyword">end</span></code></pre>
+
+    <div id="blog-nav">
+        
+            <a href="/posts/2023-12-11-Blaseball_Gifs/" style="margin-left: 0px; margin-right: auto;"><h3>&lt;&lt;&lt;next</h3></a>
+        
+
+        
+            <a href="/posts/2020-08-20-LIDAR_3/"style="margin-right: 0px; margin-left: auto;"><h3>prev&gt;&gt;&gt;</h3></a>
+        
+    </div>
+</div>
+
+
+        </div>  
+        <script>
+            new Freezeframe({trigger: "click", overlay: true});
+        </script>
+    </body>
+</html>
