@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="/main.css">
+        <link rel="stylesheet" href="/mobile.css">
+        <link rel="stylesheet" href="/games.css">
+        <script src="/js/blogThumbnailDisplay.js" type="module"></script> 
+        <script src="/js/freezeframe.min.js"></script>
+        <script
+            src="https://app.rybbit.io/api/script.js"
+            data-site-id="e3c222a23625"
+            defer
+        ></script>
+    </head>
+    <body>
+        <span class="dot" style="left: 25em; top: 10.3em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 40em; top: 12em;"></span>
+        <span class="dot" style="left: 80em; top: 8em;"></span>
+        <span class="dot" style="left: 33em; top: 12.5em;"></span>
+        <span class="dot" style="left: 16em; top: 3em;"></span>
+        <span class="dot" style="left: 74em; top: 6em;"></span>
+        <span class="dot" style="left: 27em; top: 2em;"></span>
+        <span class="dot" style="left: 38em; top: 9em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 122em; top: 11em;"></span>
+        <span class="dot" style="left: 149em; top: 4em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 127em; top: 14em;"></span>
+        <span class="dot" style="left: 83em; top: 12.3em;"></span>
+        <span class="dot" style="left: 102em; top: 11em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 50em; top: 15em;"></span>
+        <span class="dot" style="left: 41em; top: 16em;"></span>
+        <span class="dot" style="left: 120em; top: 11.5em;"></span>
+        <span class="dot" style="left: 12em; top: 10em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 26em; top: 12.2em;"></span>
+        <span class="dot" style="left: 48em; top: 8em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 54em; top: 12.5em;"></span>
+        <span class="dot" style="left: 49em; top: 3em;"></span>
+        <span class="dot" style="left: 24em; top: 6em;"></span>
+        <span class="dot" style="left: 90em; top: 2em;"></span>
+        <span class="dot" style="left: 87em; top: 9em;"></span>
+        <span class="dot" style="left: 167em; top: 11.8em;"></span>
+        <span class="dot" style="left: 129em; top: 4em;"></span>
+        <span class="dot" style="left: 177em; top: 14em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 143em; top: 12em;"></span>
+        <span class="dot" style="left: 91em; top: 11.2em;"></span>
+        <span class="dot" style="left: 65em; top: 15em;border-width:2px;background-color:#FFFFFF99;"></span>
+        <span class="dot" style="left: 141em; top: 16em;"></span>
+        <span class="dot" style="left: 108em; top: 11.5em;"></span>
+        <header-component>
+            <div class = "void">
+                <div class="nav">
+                <a href="/index.html"><img src="/images/Heart.png" alt="An anatomical heart made of computer cables"></a>
+                    <div id="nav-header">
+                        <h2>George Eltzroth</h2>
+                        <h3>Babaloga</h3>
+                    </div>
+                    <menu>
+                        <!-- <a href="/index.html">
+                            ◧&#8239; Home &#8239;◨
+                        </a> -->
+                        <a href="/games.html">
+                            ◭&#8239; Games &#8239;◮
+                        </a>
+                        <a href="/other.html">
+                            ◧&#8239; Music &#8239;◨
+                        </a>
+                        <a href="/blog.html">
+                            ◐&#8239; Blog &#8239;◑
+                        </a>
+                    </menu>
+                </div>
+            </div>
+        </header-component>
+        <div class="content" style="display:inline-block;">
+            <div class="blogpost" id="">
+    <h2></h2>
+    <h4>May 28, 2024</h4>
+    <div id="blog-nav">
+        
+
+        
+    </div>
+    <p>In March of this year, after getting back from GDC, I started a small project to familiarize myself with Unity's Netcode in the hopes of eventually adding online multiplayer to Orbital Tilt. The idea, partly inspired by Blaseball, was to put together a goofy little demo scene where connecting players would spawn in as a featureless capsule with a randomly generated name ([FIRSTNAME] the [ADJECTIVE]).</p>
+<p>I posted a screenshot and after a positive response I decided to throw a build up on itch.io and let people in. Over the next few weeks I constantly iterated and expanded the game: adding elements to the environment, creating new name templates, and refining the netcode and physics. Early on I added a leaderboard, mostly as a joke. All it counted was how many seconds a given Guy™ had been alive. Later I added different goals, which the game would randomly cycle between. Thing like "highest altitude", "most consecutive flips", and "most kills".</p>
+<img class="easy-image" src="\images\blog images\GuysEarly.png" width="100%"><br/>
+<p>Over time I fleshed out the visual and mechanical identity of Guys™. Visually, Guys™ is clearly shaped by its original status as a test project composed of the default primitives and shaders Unity provides out of the box, but that's not the whole story. The big turning point in Guys™'s visual identity was when I added wind particles as part of a physics toy. After trying out various semi-transparent sprite particles, I ended up going with opaque white spherical particles. That decision helped crystalize Guys™'s visual identity. It's not about default assets, it's about solid, simple shapes, plain surfaces, and low saturation. As I added more and more custom assets, like the yellow ring indicating which Guys™ is yours, and eventually even a custom model for the crown, that sense of visual identity helped me keep the game looking cohesive.</p>
+<div width="100%" style="display: flex;">
+    <img src="\images\blog images\GuysProgression2.png" style="min-width: 0; padding: 1pt; object-fit: contain;">
+    <img src="\images\blog images\GuysProgression4.png" style="min-width: 0; padding: 1pt; object-fit: contain;">
+</div>
+<p>Mechanically, an environment full of physics toys was a natural way to add interest and variety to the game, starting with hurdles that players could clip after jumping to send their Guys™ tumbling through the air. Pretty early on players were asking for a ragdoll button. The Guys™ are rigid cylinders but when they aren't grounded (according to a raycast from their pivot) they roll and spin freely. I was reluctant to add a ragdoll button for two reasons: first, I didn't want to clutter up the simple move-and-jump (plus a self-destruct button in case you get stuck) controls with a button just for ragdoll. Second, in my experience the humor of a character becoming a physics object wears off much faster when you can make it happen whenever you want. Instead, I added a material to the game that would cause Guys™ to not register as grounded. This satisfied players' desire to let the Guys™ lie down and roll around for longer stretches of time without putting the ability right at their fingertips. Plus, as a bonus, I used the new material to make slides, which turned out to be a lot of fun.</p>
+<video width="100%" controls>
+    <source src="\images\blog videos\Untitled_video_-_Made_with_Clipchamp_22.mp4">
+</video>
+
+    <div id="blog-nav">
+        
+
+        
+    </div>
+</div>
+
+
+        </div>  
+        <script>
+            new Freezeframe({trigger: "click", overlay: true});
+        </script>
+    </body>
+</html>

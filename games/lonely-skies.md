@@ -1,6 +1,6 @@
 ---
 title: Lonely Skies
-layout: default
+layout: layouts/default
 ---
 
 <html>

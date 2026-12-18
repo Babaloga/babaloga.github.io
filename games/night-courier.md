@@ -1,6 +1,6 @@
 ---
 title: The Night Courier
-layout: default
+layout: layouts/default
 ---
 
 <html>

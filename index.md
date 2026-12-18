@@ -1,6 +1,6 @@
 ---
 title: Center of George-Eltzroth-Related Activity
-layout: default
+layout: layouts/default
 ---
 
 <h2>George Eltzroth is a game designer and programmer</h2>

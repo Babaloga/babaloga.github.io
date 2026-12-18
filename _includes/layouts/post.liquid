@@ -1,0 +1,30 @@
+---
+title: Center of George-Eltzroth-Related Activity
+layout: layouts/default
+---
+<div class="blogpost" id="{{ page.title }}">
+    <h2>{{ page.title }}</h2>
+    <h4>{{ page.date | date: "%B %-d, %Y" }}</h4>
+    {% assign previousPost = collections.post | getPreviousCollectionItem %}
+    {% assign nextPost = collections.post | getNextCollectionItem %}
+    <div id="blog-nav">
+        {% if nextPost %}
+            <a href="{{nextPost.url}}" style="margin-left: 0px; margin-right: auto;"><h3>&lt;&lt;&lt;next</h3></a>
+        {% endif %}
+
+        {% if previousPost %}
+            <a href="{{previousPost.url}}"style="margin-right: 0px; margin-left: auto;"><h3>prev&gt;&gt;&gt;</h3></a>
+        {% endif %}
+    </div>
+    {{ content }}
+    <div id="blog-nav">
+        {% if nextPost %}
+            <a href="{{nextPost.url}}" style="margin-left: 0px; margin-right: auto;"><h3>&lt;&lt;&lt;next</h3></a>
+        {% endif %}
+
+        {% if previousPost %}
+            <a href="{{previousPost.url}}"style="margin-right: 0px; margin-left: auto;"><h3>prev&gt;&gt;&gt;</h3></a>
+        {% endif %}
+    </div>
+</div>
+

@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  
+  <title>George&#39;s Blog</title>
+  <subtitle>A blog, but written by George</subtitle>
+  <link href="https://eltzroth.me/feed.xml" rel="self" />
+  <link href="https://eltzroth.me/" />
+  <updated>2025-01-29T00:00:00Z</updated>
+  <id>https://eltzroth.me/</id>
+  <author>
+    <name>George Eltzroth</name>
+  </author>
+  <entry>
+    <title>Shaders in Godot: Simple Toon Water</title>
+    <link href="https://eltzroth.me/posts/2025-01-29-Godot_Shaders_ToonWater/" />
+    <updated>2025-01-29T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2025-01-29-Godot_Shaders_ToonWater/</id>
+    <content type="html">&lt;p&gt;Working on writing some common shaders in Godot, starting with a simple toon water shader.&lt;/p&gt;
+&lt;p&gt;&lt;video width=&quot;648&quot; height=&quot;648&quot; src=&quot;https://eltzroth.me/images/blog%20videos/ToonWaterShaderRecording.webm&quot; controls=&quot;&quot;&gt;&lt;/video&gt;&lt;/p&gt;
+&lt;p&gt;It took a bit of trial and error to find the source of that weird bubbly aliasing around the color boundaries. It turned out to be the import settings of the noise images I was using. Toggling &amp;quot;High Quality&amp;quot; on fixed the issue.&lt;/p&gt;
+&lt;p&gt;&lt;video width=&quot;648&quot; height=&quot;648&quot; src=&quot;https://eltzroth.me/images/blog%20videos/ToonWaterShaderRecording2.webm&quot; controls=&quot;&quot;&gt;&lt;/video&gt;&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Global Game Jam - Bubble Ball Bubble Bowl</title>
+    <link href="https://eltzroth.me/posts/2025-01-27-Global_Game_Jam_2025%20copy/" />
+    <updated>2025-01-27T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2025-01-27-Global_Game_Jam_2025%20copy/</id>
+    <content type="html">&lt;p&gt;For this year&#39;s global game jam I went to an in-person event hosted by IGDA DC at George Mason University.&lt;/p&gt;
+&lt;p&gt;Given the theme &amp;quot;Bubble&amp;quot; our early group of four landed on the idea of Bubble Soccer, where the twist is that multiple balls can be in play, and they can combine into a larger and higher-scoring ball. This pitch was popular enough that we ended up with 11 people on the team, and being that I was also trying to attend magfest at the same time, I happily took on a minor role on the project. My contributions mainly consisted of implementing image and sound assets, and a handful of visual effects. The wobble effect when a bubble, seal, or pufferfish collides with something was my work.&lt;/p&gt;
+&lt;p&gt;Coordinating 11 people to make a game in only 48 hours is no small task, and given that challenge I think the game turned out very well.&lt;/p&gt;
+&lt;iframe src=&quot;https://itch.io/embed/3270256&quot; width=&quot;552&quot; height=&quot;167&quot; frameborder=&quot;0&quot;&gt;&lt;a href=&quot;https://sime-gaming-studios.itch.io/bubble-ball&quot;&gt;Bubble Ball Bubble Bowl by Sime Gaming Studios, houraivictim&lt;/a&gt;&lt;/iframe&gt;</content>
+  </entry>
+  <entry>
+    <title>Porting The Painting of Evie Ward to Godot: Card Basics</title>
+    <link href="https://eltzroth.me/posts/2024-12-18-The_Painting_Card_Basics/" />
+    <updated>2024-12-18T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2024-12-18-The_Painting_Card_Basics/</id>
+    <content type="html">&lt;p&gt;Inspired by Balatro and my Tabletop Simulator port of The Painting of Evie Ward, I&#39;ve started working on a full standalone version of the game.
+Starting with a simple class containing the card value itself:&lt;/p&gt;
+&lt;img class=&quot;easy-image&quot; src=&quot;https://eltzroth.me/images/blog%20images/The_Painting_Card_Basics/CardData.png&quot;&gt;
+&lt;p&gt;From there I built out the most basic version of the card mechanics required for the game: Decks contain a pre-defined list of cards, clicking on a deck will draw a card to a designated zone.&lt;/p&gt;
+&lt;img class=&quot;easy-image&quot; src=&quot;https://eltzroth.me/images/blog%20images/The_Painting_Card_Basics/DemoScene.png&quot;&gt;
+&lt;p&gt;The zones can be easily resized with a custom widget, and the behavior of the cards in the zone can be adjusted.&lt;/p&gt;
+&lt;img class=&quot;easy-image&quot; src=&quot;https://eltzroth.me/images/blog%20images/The_Painting_Card_Basics/Inspector.png&quot;&gt;
+&lt;p&gt;I plan to continue working on this after the holidays when I have more time.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Guys&amp;trade; in the Browser</title>
+    <link href="https://eltzroth.me/posts/2024-06-06-GuysNetwork/" />
+    <updated>2024-06-06T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2024-06-06-GuysNetwork/</id>
+    <content type="html">&lt;p&gt;As a graphics-light, multiplayer-only game, Guys™ seems like a natural fit to be a browser game. It would also be a much easier way of adding Mac support without having to outsource to a friend with access to a Mac every time I updated the game. Being such a natural fit, it&#39;s something I tried right away. Building the game for WebGL and getting the netcode working over websockets were both pretty simple. The problem I ran into was https. Browsers don&#39;t like it when you create insecure websocket connections from a secure page (for instance, an itch.io page) so I&#39;d have to use secure websockets, which meant getting a proper certificate for my home server. It was my first time dealing with SSL myself, and with it being a relatively new and niche feature of Unity netcode there weren&#39;t a lot of resources to pull from. Even the documentation was very spotty.&lt;/p&gt;
+&lt;p&gt;After working at it for a while I took a break and got around the issue entirely by hosting the game on Github Pages and telling people to backspace the &amp;quot;s&amp;quot; that their browsers were automatically adding after the &amp;quot;http&amp;quot; in the url, but that was obviously not an ideal solution so eventually I muddled through getting secure web sockets working.&lt;/p&gt;
+&lt;p&gt;UPDATE - JUNE 14th 2024:&lt;/p&gt;
+&lt;p&gt;TLS lies dead at my feet. I got an SSL certificate for my home server and got secure websockets working in Unity. Guys™ can now run in-browser from itch.io.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Guys&amp;trade;</title>
+    <link href="https://eltzroth.me/posts/2024-05-29-Guys/" />
+    <updated>2024-05-29T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2024-05-29-Guys/</id>
+    <content type="html">&lt;p&gt;In March of this year, after getting back from GDC, I started a small project to familiarize myself with Unity&#39;s Netcode in the hopes of eventually adding online multiplayer to Orbital Tilt. The idea, partly inspired by Blaseball, was to put together a goofy little demo scene where connecting players would spawn in as a featureless capsule with a randomly generated name ([FIRSTNAME] the [ADJECTIVE]).&lt;/p&gt;
+&lt;p&gt;I posted a screenshot and after a positive response I decided to throw a build up on itch.io and let people in. Over the next few weeks I constantly iterated and expanded the game: adding elements to the environment, creating new name templates, and refining the netcode and physics. Early on I added a leaderboard, mostly as a joke. All it counted was how many seconds a given Guy™ had been alive. Later I added different goals, which the game would randomly cycle between. Thing like &quot;highest altitude&quot;, &quot;most consecutive flips&quot;, and &quot;most kills&quot;.&lt;/p&gt;
+&lt;img class=&quot;easy-image&quot; src=&quot;https://eltzroth.me/images/blog%20images/GuysEarly.png&quot; width=&quot;100%&quot;&gt;&lt;br&gt;
+&lt;p&gt;Over time I fleshed out the visual and mechanical identity of Guys™. Visually, Guys™ is clearly shaped by its original status as a test project composed of the default primitives and shaders Unity provides out of the box, but that&#39;s not the whole story. The big turning point in Guys™&#39;s visual identity was when I added wind particles as part of a physics toy. After trying out various semi-transparent sprite particles, I ended up going with opaque white spherical particles. That decision helped crystalize Guys™&#39;s visual identity. It&#39;s not about default assets, it&#39;s about solid, simple shapes, plain surfaces, and low saturation. As I added more and more custom assets, like the yellow ring indicating which Guys™ is yours, and eventually even a custom model for the crown, that sense of visual identity helped me keep the game looking cohesive.&lt;/p&gt;
+&lt;div width=&quot;100%&quot; style=&quot;display: flex;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/GuysProgression2.png&quot; style=&quot;min-width: 0; padding: 1pt; object-fit: contain;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/GuysProgression4.png&quot; style=&quot;min-width: 0; padding: 1pt; object-fit: contain;&quot;&gt;
+&lt;/div&gt;
+&lt;p&gt;Mechanically, an environment full of physics toys was a natural way to add interest and variety to the game, starting with hurdles that players could clip after jumping to send their Guys™ tumbling through the air. Pretty early on players were asking for a ragdoll button. The Guys™ are rigid cylinders but when they aren&#39;t grounded (according to a raycast from their pivot) they roll and spin freely. I was reluctant to add a ragdoll button for two reasons: first, I didn&#39;t want to clutter up the simple move-and-jump (plus a self-destruct button in case you get stuck) controls with a button just for ragdoll. Second, in my experience the humor of a character becoming a physics object wears off much faster when you can make it happen whenever you want. Instead, I added a material to the game that would cause Guys™ to not register as grounded. This satisfied players&#39; desire to let the Guys™ lie down and roll around for longer stretches of time without putting the ability right at their fingertips. Plus, as a bonus, I used the new material to make slides, which turned out to be a lot of fun.&lt;/p&gt;
+&lt;video width=&quot;100%&quot; controls=&quot;&quot;&gt;
+    &lt;source src=&quot;https://eltzroth.me/images/blog%20videos/Untitled_video_-_Made_with_Clipchamp_22.mp4&quot;&gt;
+&lt;/video&gt;
+</content>
+  </entry>
+  <entry>
+    <title>New Website</title>
+    <link href="https://eltzroth.me/posts/2024-05-13-New_Website/" />
+    <updated>2024-05-13T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2024-05-13-New_Website/</id>
+    <content type="html">&lt;p&gt;First blog post on the new site. I&amp;#39;m leaving squarespace behind because it was too much of a hassle.&lt;/p&gt;
+&lt;p&gt;With this new site I can create my own systems for updating the blog, so while this entry is typed manually in markdown language, future entries may be assembled automatically.&lt;/p&gt;
+&lt;p&gt;I will also probably make some retroactive posts, filling in what I&amp;#39;ve been doing as well as porting over posts from my old squarespace site and my new tumblr.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Distance Fields</title>
+    <link href="https://eltzroth.me/posts/2024-04-22-Distance_Fields/" />
+    <updated>2024-04-22T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2024-04-22-Distance_Fields/</id>
+    <content type="html">&lt;p&gt;Distance fields!&lt;/p&gt;
+&lt;div width=&quot;100%&quot; style=&quot;display: flex;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/Distance_Fields/BeachOutline.jpg&quot; style=&quot;min-width: 0; padding: 1pt; object-fit: contain;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/Distance_Fields/BeachFields.jpg&quot; style=&quot;min-width: 0; padding: 1pt; object-fit: contain;&quot;&gt;
+&lt;/div&gt;
+Set up a process for generating distance fields from line drawings. Each non-transparent pixel is assigned a color representing its position, with the red channel storing the x coord and the green channel storing the y coord. Then each of the transparent pixels is filled in with the color corresponding to the closest solid pixel.
+&lt;div width=&quot;100%&quot; style=&quot;display: flex;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/Distance_Fields/BridgeOutline.jpg&quot; style=&quot;min-width: 0; padding: 1pt; object-fit: contain;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/Distance_Fields/BridgeFields.jpg&quot; style=&quot;min-width: 0; padding: 1pt; object-fit: contain;&quot;&gt;
+&lt;/div&gt;
+This way you can quickly find the closest point on the drawing to any particle simply by sampling the distance field texture at the particle&#39;s position.</content>
+  </entry>
+  <entry>
+    <title>The Shore</title>
+    <link href="https://eltzroth.me/posts/2024-04-20-The_Shore/" />
+    <updated>2024-04-20T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2024-04-20-The_Shore/</id>
+    <content type="html">&lt;p&gt;Concept scene that came to me in a slightly feverish state about 9 days ago. I was going to leave it at this but now I&#39;m having ideas so who knows.&lt;/p&gt;
+&lt;iframe frameborder=&quot;0&quot; src=&quot;https://itch.io/embed/2657536?border_width=0&amp;amp;bg_color=000000&amp;amp;fg_color=ffffff&amp;amp;link_color=f0ba91&amp;amp;border_color=000000&quot; width=&quot;550&quot; height=&quot;165&quot;&gt;&lt;a href=&quot;https://babaloga.itch.io/shore&quot;&gt;Shore by Babaloga&lt;/a&gt;&lt;/iframe&gt;
+&lt;p&gt;This was a very interesting experience for me, a classical artist moment where a bolt of inspiration struck and I hurried to get the concept on the screen before I lost it.
+The particles are the star of the show here but this is also my first time putting together a retro-style text box with those little speech sounds (which, as far as I can tell, don&#39;t really have a consensus name?)&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Project Treadmill Godot (LIDAR&amp;nbsp;4)</title>
+    <link href="https://eltzroth.me/posts/2024-02-22-LIDAR_4/" />
+    <updated>2024-02-22T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2024-02-22-LIDAR_4/</id>
+    <content type="html">&lt;p&gt;The best way to learn a new engine is to jump right into the deep end, right? No? Well, too late. I decided to familiarize myself with Godot by re-creating my LIDAR effect in the new engine.&lt;/p&gt;
+&lt;h3 id=&quot;part-1-re-invent-the-laser&quot;&gt;Part 1: Re-invent the laser&lt;/h3&gt;
+&lt;p&gt;I picked up a few tricks over the course of my original LIDAR project, so I figured if I’m starting from scratch maybe I could try to find a different way of doing things. My first thought was that instead of capturing and re-projecting the world geometry, I could simply use a shader to render the effect I want directly on the geometry.&lt;/p&gt;
+&lt;img class=&quot;easy-image&quot; src=&quot;https://eltzroth.me/images/blog%20images/LIDAR4-1.png&quot;&gt;
+&lt;p&gt;While this approach was promising, especially in terms of performance, it had the disadvantage that objects didn’t inherently occlude each other from the LIDAR caster’s view. I found a workable solution using Godot’s regular lighting system to create the occlusion effect by hijacking the built-in shadow maps&lt;/p&gt;
+&lt;img class=&quot;easy-image&quot; src=&quot;https://eltzroth.me/images/blog%20images/LIDAR4-2.png&quot;&gt;
+&lt;p&gt;There were two problems with this approach, one major and one minor. The minor problem was that the method I used for creating the stripes (essentially the inclination angle from the caster to the pixel mod 2, then floored) didn’t actually recreate the effect I was going for. The stripes got wider further from the caster and at steep angles.&lt;/p&gt;
+&lt;p&gt;This may have been a solvable problem but the bigger issue was that this method eliminated the effect of narrowing the angle of the LIDAR sweep to get more detail and range, which was one of the more interesting and unique features of the system as it existed in Unity. This is also likely a solvable problem, but at this point I decided that the original ring-of-cameras method might be less performant, but it was also more robust and easier to tweak and improve. So I dropped this new method and set about re-creating the method I’d used in Unity.&lt;/p&gt;
+&lt;h3 id=&quot;part-2-wow-debugging-shaders-looks-rad&quot;&gt;Part 2: Wow, debugging shaders looks rad&lt;/h3&gt;
+&lt;p&gt;At first porting the system to Godot is fairly straightforward. Instead of Render Textures they’re Subviewports but the broad strokes are the same. The first roadblock comes when it’s time to project the points back into the world. Unity made this easy, there was a built-in method to generate a dynamic mesh on the GPU, and several unique shader tools for converting between the various coordinate spaces involved in rendering.&lt;/p&gt;
+&lt;video controls=&quot;&quot;&gt;
+    &lt;source src=&quot;https://eltzroth.me/images/blog%20videos/LIDAR4-V.mp4&quot;&gt;
+&lt;/video&gt;
+&lt;div width=&quot;100%&quot; style=&quot;display: flex;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/LIDAR4-3-1.png&quot; style=&quot;min-width: 0; padding: 1pt;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/LIDAR4-3-2.png&quot; style=&quot;min-width: 0; padding: 1pt;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/LIDAR4-3-3.png&quot; style=&quot;min-width: 0; padding: 1pt;&quot;&gt;
+&lt;/div&gt;
+&lt;p&gt;After several days of trial and error, and reading Godot’s documentation, I got the effect working, though not as efficiently as it did in Unity, and with one major drawback…&lt;/p&gt;
+&lt;h3 id=&quot;part-3-anamorphs&quot;&gt;Part 3: Anamorphs&lt;/h3&gt;
+&lt;p&gt;One feature of Unity that the original version of this effect relies on is that it can do anamorphic projection, using a camera with one aspect ratio to render an image with a different aspect ratio, such that the ratio of pixels per degree of FOV is different for the horizontal axis than it is for the vertical axis. This is important for the LIDAR effect because having a higher points-per-degree density on the horizontal axis helps create that signature striped LIDAR look, and being able to adjust that ratio in real time is crucial for the sweep-narrowing mechanic to work.&lt;/p&gt;
+&lt;p&gt;Godot has no such feature. In fact, the current release builds offer no tools for altering the projection matrix of its cameras. Thankfully, it does have a tool for creating a custom projection matrix, which I generate once at startup and then every time the sweep angle is broadened or narrowed. The matrix gets passed to the shader and used in the vertex shader instead of the camera’s actual projection matrix. To my surprise, this method worked pretty much right away, no major debugging or tweaking required.&lt;/p&gt;
+&lt;div width=&quot;100%&quot; style=&quot;display: flex;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/LIDAR4-4-1.png&quot; style=&quot;min-width: 0; padding: 1pt;&quot;&gt;
+    &lt;img src=&quot;https://eltzroth.me/images/blog%20images/LIDAR4-4-2.png&quot; style=&quot;min-width: 0; padding: 1pt;&quot;&gt;
+&lt;/div&gt;
+&lt;p&gt;I also managed to improve the performance nearly to where it was in the unity version by removing a bottleneck in how the data was passed from the initial camera renders to the shader that draws the points. Plus, this version doesn’t have the same segmenting issue the Unity one does, where the borders between neighboring cameras are plainly visible in the final point render.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Blaseball Gifs Timeline</title>
+    <link href="https://eltzroth.me/posts/2023-12-11-Blaseball_Gifs/" />
+    <updated>2023-12-11T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2023-12-11-Blaseball_Gifs/</id>
+    <content type="html">&lt;h3&gt;Early Era&lt;/h3&gt;
+&lt;div style=&quot;display:flex; flex-direction:column; text-align: center;&quot;&gt;
+    &lt;div style=&quot;padding:5px; width: 100; min-width: fit-content;&quot;&gt;
+        &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/GoodAtBlaseball.gif&quot;&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;display:flex; flex-direction: row;&quot;&gt;
+        &lt;div style=&quot;padding:5px; width: calc(50% - 10px); height: auto;&quot;&gt;
+            &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_JandsQuestionGood.gif&quot;&gt;
+        &lt;/div&gt;
+        &lt;div style=&quot;padding:5px; width: calc(50% - 10px); height: auto;&quot;&gt;
+            &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_JandsExclaimGoodnt.gif&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;padding:5px; height: auto; min-width: fit-content;&quot;&gt;
+        &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_TheCoreMechics.gif&quot;&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+&lt;h3&gt;Gif-For-Hire Era&lt;/h3&gt;
+&lt;div style=&quot;display: flex; flex-wrap: wrap; align-items: center; text-align: center;&quot;&gt;
+    &lt;div style=&quot;padding:5px;width: calc(50% - 15px);&quot;&gt;
+        &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_TacoBaco.gif&quot;&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;padding:5px;width: calc(50% - 15px);&quot;&gt;
+        &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_WAFC.gif&quot;&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;padding:5px;width: calc(50% - 15px);&quot;&gt;
+        &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_PlayBall.gif&quot;&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;padding:5px;width: calc(50% - 15px);&quot;&gt;
+        &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_PlapYba.gif&quot;&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;padding:5px;width: calc(50% - 15px);&quot;&gt;
+        &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_WardsUp.gif&quot;&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;padding:5px;width: calc(50% - 15px);&quot;&gt;
+        &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_MaxVelocity.gif&quot;&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+&lt;h3&gt;Postmodern Era&lt;/h3&gt;
+&lt;div style=&quot;display:flex; flex-direction: column;&quot;&gt;
+    &lt;div style=&quot;display:flex; flex-direction: row;&quot;&gt;
+        &lt;div style=&quot;padding:5px; width: calc(50% - 10px); height: auto;&quot;&gt;
+            &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/WhatHapennedToMeganIto.gif&quot;&gt;
+        &lt;/div&gt;
+        &lt;div style=&quot;padding:5px; width: calc(50% - 10px); height: auto;&quot;&gt;
+            &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/Babaloga_LetThatSi.gif&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;display:flex; flex-direction: row;&quot;&gt;
+        &lt;div style=&quot;padding:5px; width: calc(50% - 10px); height: auto;&quot;&gt;
+            &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/FishBack_Swirl.gif&quot;&gt;
+        &lt;/div&gt;
+        &lt;div style=&quot;padding:5px; width: calc(50% - 10px); height: auto;&quot;&gt;
+            &lt;img class=&quot;freezeframe&quot; src=&quot;https://eltzroth.me/images/portfolio%20gifs/FishBack_Line.gif&quot;&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Project Treadmill 2 (LIDAR&amp;nbsp;3)</title>
+    <link href="https://eltzroth.me/posts/2020-08-20-LIDAR_3/" />
+    <updated>2020-08-20T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2020-08-20-LIDAR_3/</id>
+    <content type="html">&lt;p&gt;I managed to greatly increase performance by removing the raycasting phase and replacing it with a series of cameras. These cameras apply a special shader to everything they render, writing the relative x, y, and z coordinates of each pixel in world space to that pixels r, g, and b values, then using the alpha channel as a depth map. This allows me to easily reconstruct the point cloud without ever sending data back to the CPU.&lt;/p&gt;
+&lt;div width=&quot;100%&quot; style=&quot;display: flex;&quot;&gt;
+    &lt;div style=&quot;display:block; width: 50%;&quot;&gt;&lt;img src=&quot;https://eltzroth.me/images/blog%20images/LIDAR3-1-1.png&quot; style=&quot;display:block; min-width: 0; max-height: 30vh; object-fit: contain; padding: 1pt; margin: auto;&quot;&gt;&lt;p style=&quot;text-align:center;&quot;&gt;Color rendering showing relative X, Y, and Z&lt;/p&gt;&lt;/div&gt;
+    &lt;div style=&quot;display:block; width: 50%;&quot;&gt;&lt;img src=&quot;https://eltzroth.me/images/blog%20images/LIDAR3-1-2.png&quot; style=&quot;display:block; min-width: 0; max-height: 30vh; object-fit: contain; padding: 1pt; margin: auto;&quot;&gt;&lt;p style=&quot;text-align:center;&quot;&gt;Alpha channel showing distance from the camera&lt;/p&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p&gt;To change the horizontal and vertical density of the points I just have to change the resolution of the render texture.&lt;/p&gt;
+&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/9oM9T5wzhio?si=hOvUPlb16MiosCHi&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;You can see in the video above that Unity&#39;s texture filtering initially caused stray points around the edges of objects, but that was easily solved by disabling all filters and anti-aliasing on the render textures.  This approach works beautifully for the most part, but there are still a few problems. Most prominent is that the points seem to be rendering at different brightness depending on their position on screen, and the borders between cameras create obvious lines out from the center.&lt;/p&gt;
+&lt;img class=&quot;easy-image&quot; src=&quot;https://eltzroth.me/images/blog%20images/LIDAR3-2.png&quot; style=&quot;min-width: 0; padding: 1pt;&quot;&gt;
+&lt;p&gt;I initially thought those radial lines were caused by two cameras overlapping by one pixel, but all of my attempts to fix that have either been unsuccessful or have left gaps between the cameras.&lt;/p&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Project Treadmill (LIDAR&amp;nbsp;2)</title>
+    <link href="https://eltzroth.me/posts/2020-01-10-LIDAR_2/" />
+    <updated>2020-01-10T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2020-01-10-LIDAR_2/</id>
+    <content type="html">&lt;p&gt;Continued work on the LIDAR inspired visuals. I introduced noise to the position of the points that increases with distance to simulate atmospheric distortion. I also created a simple character model from 3D primitives and animated its movement to better visualize how it would look alongside the point cloud.&lt;/p&gt;
+&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/OovU0t_wU3M?si=P0t1hbcslzs0Ak32&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;Unfortunately the frame rates I was getting were still pretty low. This time it was rendering the points that was the bottleneck. My first version of this system simply created and destroyed a sprite for each point every frame, which was horribly inefficient. I tried pooling the sprite renderers, which helped a little. Using a particle system helped more, but assigning a location to each particle was still too slow. Finally, I created a dynamic mesh with vertices at each of the raycast hits. This greatly improved the performance, but I haven’t yet figured out how to re-create the atmospheric distortion effect in this new system.&lt;/p&gt;
+&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/gKFLvCmQZcM?si=_UwMfQtVrC54mInO&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+&lt;h3&gt;Examples of the LIDAR effect&lt;/h3&gt;
+&lt;div width=&quot;100%&quot; style=&quot;display: flex;&quot;&gt;
+    &lt;div style=&quot;display:block; width: 50%; padding:1pt;&quot;&gt;
+        &lt;img src=&quot;https://eltzroth.me/images/blog%20images/LIDAR2-1.png&quot; style=&quot;display:block; min-width: 0; padding: 1pt; margin: auto;&quot;&gt;
+        &lt;p style=&quot;text-align:center;&quot;&gt;A more detailed prop (a collapsed version of the player character machine)&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div style=&quot;display:block; width: 50%; padding:1pt;&quot;&gt;
+        &lt;img src=&quot;https://eltzroth.me/images/blog%20images/LIDAR2-2.png&quot; style=&quot;display:block; min-width: 0; padding: 1pt; margin: auto;&quot;&gt;
+        &lt;p style=&quot;text-align:center;&quot;&gt;City street environment&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+</content>
+  </entry>
+  <entry>
+    <title>Experiments with a LIDAR-inspired visual style</title>
+    <link href="https://eltzroth.me/posts/2019-10-30-LIDAR_1/" />
+    <updated>2019-10-30T00:00:00Z</updated>
+    <id>https://eltzroth.me/posts/2019-10-30-LIDAR_1/</id>
+    <content type="html">&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/bwBItkM3w78?si=K7mW1MVULdPMdvrF&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;First prototype, worked by casting rays and instantiating sprites. Without any kind of batching, the performance was terrible.&lt;/p&gt;
+&lt;iframe width=&quot;560&quot; height=&quot;315&quot; src=&quot;https://www.youtube.com/embed/-kNxOiblESg?si=eDi74-eNl8wPlpUs&quot; title=&quot;YouTube video player&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share&quot; referrerpolicy=&quot;strict-origin-when-cross-origin&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+&lt;p&gt;By moving the raycasting to the GPU I was able to nearly double the performance. I also lowered the opacity of the dots as distance from the player increased. This made it possible to scope in on distant objects, making them more visible by narrowing the visible angle.&lt;/p&gt;
+</content>
+  </entry>
+</feed>

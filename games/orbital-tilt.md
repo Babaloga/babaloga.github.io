@@ -1,6 +1,6 @@
 ---
 title: Orbital Tilt
-layout: default
+layout: layouts/default
 ---
 
 <html>

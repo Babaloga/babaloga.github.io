@@ -1,6 +1,6 @@
 ---
 title: Center of George-Eltzroth-Related Activity
-layout: default
+layout: layouts/default
 ---
 <div>
     <h1 style="text-align-last: justify;" id="music">Music ▿ ▿ ▿ ▿ ⧩</h1>
@@ -25,7 +25,7 @@ layout: default
             <p>After the first wave of logos I noticed that they all also plausibly represented the player's head or face, so I made that part of my design goals moving forward.</p>
         </div>
         <figure>
-            <img src="images\portfolio images\player logos\Willowtree.png">
+            <img src="/images\portfolio images\player logos\Willowtree.png">
             <figcaption>
                 <h4>Willowtree Botanical Gardens</h4>
                 <h5>[ Wave 1 ]</h5>
@@ -34,7 +34,7 @@ layout: default
             </figcaption>
         </figure>
         <figure>
-            <img src="images\portfolio images\player logos\Suljak.png">
+            <img src="/images\portfolio images\player logos\Suljak.png">
             <figcaption>
                 <h4>Suljak Glassworks</h4>
                 <h5>[ Wave 1 ]</h5>
@@ -44,7 +44,7 @@ layout: default
             </figcaption>
         </figure>
         <figure>
-            <img src="images\portfolio images\player logos\Drumsolo.png">
+            <img src="/images\portfolio images\player logos\Drumsolo.png">
             <figcaption>
                 <h4>Drumsolo Community Lounge</h4>
                 <h5>[ Wave 1 ]</h5>
@@ -53,7 +53,7 @@ layout: default
             </figcaption>
         </figure>
         <figure>
-            <img src="images\portfolio images\player logos\Holbrook.png">
+            <img src="/images\portfolio images\player logos\Holbrook.png">
             <figcaption>
                 <h4>Holbrook Arcade</h4>
                 <h5>[ Wave 1 ]</h5>
@@ -63,7 +63,7 @@ layout: default
             </figcaption>
         </figure>
         <figure>
-            <img src="images\portfolio images\player logos\Judochop.png">
+            <img src="/images\portfolio images\player logos\Judochop.png">
             <figcaption>
                 <h4>Judochop Books & Comics</h4>
                 <h5>[ Wave 2 ]</h5>
@@ -73,7 +73,7 @@ layout: default
             </figcaption>
         </figure>
         <figure>
-            <img src="images\portfolio images\player logos\McElroy.png">
+            <img src="/images\portfolio images\player logos\McElroy.png">
             <figcaption>
                 <h4>McElroy Textile Supply</h4>
                 <h5>[ Wave 2 ]</h5>
@@ -82,7 +82,7 @@ layout: default
             </figcaption>
         </figure>
         <figure>
-            <img src="images\portfolio images\player logos\Snart.png">
+            <img src="/images\portfolio images\player logos\Snart.png">
             <figcaption>
                 <h4>Snart Medical Clinic</h4>
                 <h5>[ Wave 2 ]</h5>
@@ -92,7 +92,7 @@ layout: default
             </figcaption>
         </figure>
         <figure>
-            <img src="images\portfolio images\player logos\Taswell.png">
+            <img src="/images\portfolio images\player logos\Taswell.png">
             <figcaption>
                 <h4>Taswell Wedding Planners</h4>
                 <h5>[ Wave 2 ]</h5>
