@@ -9,7 +9,6 @@
         <link rel="stylesheet" href="/css/main.css">
         <link rel="stylesheet" href="/css/mobile.css">
         <link rel="stylesheet" href="/css/games.css">
-        <link rel="stylesheet" href="/css/solarized-dark.css">
         <script src="/js/blogThumbnailDisplay.js" type="module"></script> 
         <script src="/js/freezeframe.min.js"></script>
         <script
@@ -54,7 +53,9 @@
         <header-component>
             <div class = "void">
                 <div class="nav">
-                <a href="/index.html"><img src="/images/Heart.png" alt="An anatomical heart made of computer cables"></a>
+                    <a href="/index.html">
+                        <img src="/images/Heart.png" alt="An anatomical heart made of computer cables" style="transform: rotate(37deg);">
+                    </a>
                     <div id="nav-header">
                         <h2>George Eltzroth</h2>
                         <h3>Babaloga</h3>
@@ -73,93 +74,156 @@
                             ◐&#8239; Blog &#8239;◑
                         </a>
                     </menu>
+                    <div style="position:absolute; bottom:100px; width: 100%">
+                        <a id="social-button-white" href="https://docs.google.com/forms/d/e/1FAIpQLSdiQbGuGiJZx7Wa6qCxTOv-_Fccgq09HYZRXqFIgW2abtGW1w/viewform?usp=publish-editor" target="_blank">Contact Me</a>
+                    </div>
                 </div>
             </div>
         </header-component>
         <div class="content" style="display:inline-block;">
             <h2>George Eltzroth is a game designer and programmer</h2>
 <h3>Currently based in Brooklyn</h3>
-<p id="socials" style="text-align: justify; text-align-last: justify; display: flex;">
-    <style>
-        #socials a
-        {
-            border-style:solid;
-            border-width: 5pt;
-            background-color: #000000aa;
-            text-decoration: none;
-            width: 100pt;
-            padding: 5pt;
-            /*padding-bottom: 5pt;*/
-            margin: 5pt;
-            margin-left:auto;
-            margin-right: auto;
-            text-align: center;
-            text-align-last: center;
-            line-height: 28pt;
-            height: 30pt;
-            font-family: STV;
-            transition-duration: 0.2s;
-            transition-timing-function: ease-out;
-            color: #c184c9;
-        }
-        #socials a:hover
-        {
-            color:rgb(255, 186, 232);
-            transition-duration: 0.2s;
-        }
-        /*#socials a:hover
-        {
-            animation:  shake 2s linear 0s infinite ;
-            padding-bottom: 50pt;
-        }
-        @keyframes shake{
-            0%{
-            width: 100pt;
-            height: 30pt;
-            }
-            25%{
-                width: 110pt;
-                height: 25pt;
-            }
-            50%{
-                width: 100pt;
-                height: 30pt;
-            }
-            75%{
-                width: 90pt;
-                height: 35pt;
-            }
-            100%{
-                width: 100pt;
-                height: 30pt;
-            }
-        }*/
-    </style>
-    <br/>
-    <a href="https://babaloga.itch.io/">Itch.io</a>
-    <a href="https://soundcloud.com/user-938810952">SoundCloud</a>
-    <a href="https://www.linkedin.com/in/george-eltzroth-b03608161/">LinkedIn</a>
-</p>
-<div style="display:inline-flex; margin-top: 20pt; ">
+<div style="display:inline-flex; margin-top: 0pt;">
     <div style="display:block; vertical-align:top; width: auto; min-width: 40%; margin-right: 1%;">
-    <div style="padding: 1em; background-color: #000000">
-        <h4 style="padding-top: 0pt; margin-top: 0pt;">About Me:</h4>
-        <ul style="list-style-type: &quot;◐ &quot;;" >
-            <li>I am a game designer focused on expressive systems and mechanics</li>
-            <li>I know a good jambalaya recipe</li>
-            <li>I am comfortable with C#, C++, and GDScript</li>
-            <!-- <li>I play cello pretty well</li>
-            <li>I play recorder and mandocello kind of ok</li>
-            <li>I know a good jambalaya recipe</li>
-            <li>I like audiobooks and walking</li>
-            <li>I have made one OR MORE game(s)</li> -->
-        </ul>
-    </div>
-    </div>
-    <div style="align-content: start; vertical-align:top; width: auto; height: auto; padding: 1em; background-color: #000000">
-        <h4 style="padding-top: 0pt; margin-top: 0pt; width: auto;">Evita [Not George Eltzroth]</h4>
-        <img style="object-position: top; object-fit: scale-down; height: auto; max-height: 50vh; width: auto;" src="\images\home\Evita.jpg">
-    </div>
+        <div style="padding: 1em; background-color: #000000">
+            <h4 style="padding-top: 0pt; margin-top: 0pt;">About Me:</h4>
+            <ul style="list-style-type: &quot;◐ &quot;;" >
+                <li>I am a game designer focused on expressive systems and mechanics</li>
+                <li>I know a good jambalaya recipe</li>
+                <li>I am comfortable with C#, C++, and GDScript</li>
+                <!-- <li>I play cello pretty well</li>
+                <li>I play recorder and mandocello kind of ok</li>
+                <li>I know a good jambalaya recipe</li>
+                <li>I like audiobooks and walking</li>
+                <li>I have made one OR MORE game(s)</li> -->
+            </ul>
+        </div>
+        <div style="height: 25vh; overflow-y: scroll; margin-top: 1em; padding: 1em; background-color: #000000FF">
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2025-01-29-Godot_Shaders_ToonWater/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Shaders in Godot: Simple Toon Water</h3>
+<h4>January 28, 2025</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2025-01-27-Global_Game_Jam_2025 copy/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Global Game Jam - Bubble Ball Bubble Bowl</h3>
+<h4>January 26, 2025</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2024-12-18-The_Painting_Card_Basics/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Porting The Painting of Evie Ward to Godot: Card Basics</h3>
+<h4>December 17, 2024</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2024-06-06-GuysNetwork/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Guys™ in the Browser</h3>
+<h4>June 5, 2024</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2024-05-29-Guys/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Guys™</h3>
+<h4>May 28, 2024</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2024-05-13-New_Website/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>New Website</h3>
+<h4>May 12, 2024</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2024-04-22-Distance_Fields/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Distance Fields</h3>
+<h4>April 21, 2024</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2024-04-20-The_Shore/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>The Shore</h3>
+<h4>April 19, 2024</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2024-02-22-LIDAR_4/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Project Treadmill Godot (LIDAR 4)</h3>
+<h4>February 21, 2024</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2023-12-11-Blaseball_Gifs/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Blaseball Gifs Timeline</h3>
+<h4>December 10, 2023</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2023-12-03-Secret_Pancake_Robot/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Secret Pancake Robot in Lua</h3>
+<h4>December 2, 2023</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2020-08-20-LIDAR_3/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Project Treadmill 2 (LIDAR 3)</h3>
+<h4>August 19, 2020</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2020-01-10-LIDAR_2/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Project Treadmill (LIDAR 2)</h3>
+<h4>January 9, 2020</h4>
+</div>
+</a>
+</div></p>
+<p><div class="blogpost-thumb-mini" id="" style="display:flex;">
+<a href="/posts/2019-10-30-LIDAR_1/" style="height: 100%; width: 100%; display:flex; flex-direction: row;"><br>
+<div>
+<h3>Experiments with a LIDAR-inspired visual style</h3>
+<h4>October 29, 2019</h4>
+</div>
+</a>
+</div></p>
+<p></div>
+</div>
+<div style="align-content: start; vertical-align:top; width: auto; height: fit-content;">
+<div id="socials" style="text-align: justify; text-align-last: justify; display: flex; height: fit-content;">
+<a id="social-button" href="https://babaloga.itch.io/">Itch.io</a>
+<a id="social-button" href="https://soundcloud.com/user-938810952">SoundCloud</a>
+<a id="social-button" href="https://www.linkedin.com/in/george-eltzroth-b03608161/">LinkedIn</a>
+</div>
+<div style="align-content: start; vertical-align:top; width: auto; height: fit-content; padding: 1em; background-color: #000000">
+<h4 style="padding-top: 0pt; margin-top: 0pt; width: auto;">Evita [Not George Eltzroth]</h4>
+<a href="\images\home\Evita.jpg" target="_blank"><img style="object-position: top; object-fit: scale-down; height: auto; max-height: 50vh; width: auto;" src="\images\home\Evita.jpg"></a>
+</div>
+</div></p>
 </div>
 
         </div>  

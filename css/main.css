@@ -107,6 +107,7 @@ body {
     margin-left: auto;
     /*border: 1px solid white;*/
     z-index:1;
+    position: relative;
   }
 
   .nav img {
@@ -148,7 +149,7 @@ body {
 
   .content 
   {
-    background:rgba(0, 0, 0, 0.308);
+    background:rgba(0, 0, 0, 0.5);
     border-width: 5px;
     border-color: #FFFFFFFF;
     margin: 10px 10px 0px 10px;
@@ -165,10 +166,10 @@ body {
     z-index:1;
   }
 
-  .content p
+  /*.content p
   {
     text-shadow: rgba(0, 0, 0, 1) 1px 0 20px;
-  }
+  }*/
 
   .content p a:link
   {
@@ -341,7 +342,65 @@ body {
     text-align-last: justify;
     font-family: Bitter;
     font-weight: bold;
+    font-size: 14pt;
     transition-duration: 1.8s;
+  }
+
+  #socials a{
+      margin: 5pt;
+  }
+
+  #social-button
+  {
+      border-style:solid;
+      border-width: 5pt;
+      background-color: #000000aa;
+      text-decoration: none;
+      width: 33%;
+      padding: 5pt;
+      /*padding-bottom: 5pt;*/
+
+      text-align: center;
+      text-align-last: center;
+      line-height: 18pt;
+      height: 20pt;
+      font-family: STV;
+      transition-duration: 0.2s;
+      transition-timing-function: ease-out;
+      color: #c184c9;
+  }
+
+  #social-button:hover
+  {
+      color:rgb(255, 186, 232);
+      transition-duration: 0.2s;
+  }
+
+  #social-button-white
+  {
+    display:block;
+    border-style:solid;
+    border-width: 2pt;
+    background-color: #000000aa;
+    text-decoration: none;
+    padding: 10pt;
+    /*padding-bottom: 5pt;*/
+
+    text-align: center;
+    text-align-last: center;
+    line-height: 18pt;
+    height: 20pt;
+    font-family: STV;
+    font-size: small;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-out;
+    color: #FFFFFF;
+  }
+
+  #social-button-white:hover
+  {
+      color:rgb(255, 237, 186);
+      transition-duration: 0.2s;
   }
 
   #soundtracks-primary
@@ -453,6 +512,61 @@ body {
   }
 
 
+  .blogpost-thumb-mini div
+  {
+    width: 100%;
+    min-width: minmax(min-content, 100%);
+    max-width: 100%;
+    background:#00000055;
+    border:1px solid white;
+    align-items: center;
+    text-align: left;
+    text-decoration: none;
+    height: 70px;
+    margin: 5px;
+    padding-left: 5pt;
+    padding-right: 5%;
+    transition-duration: 0.5s;
+    font-size: 8pt;
+    text-wrap: wrap;
+    position: relative
+  }
+
+  .blogpost-thumb-mini:hover div
+  {
+    background:#220022FF;
+  }
+
+  .blogpost-thumb-mini a
+  {
+    text-decoration: none;
+    color: white;
+  }
+
+  .blogpost-thumb-mini:hover h3
+  {
+    width: 100%;
+  }
+
+  .blogpost-thumb-mini h3
+  {
+    margin-top: 5pt;
+    width: 100%;
+    margin-bottom: 1pt;
+    line-height: normal;
+    font-size: small;
+    background: none;
+    transition-duration: 0.5s;
+  }
+
+  .blogpost-thumb-mini h4
+  {
+    width: max-content;
+    color: #d69bdf;
+    background: none;
+    position: absolute;
+    bottom: 1pt;
+  }
 
   .blogpost-thumb div
   {
@@ -502,10 +616,6 @@ body {
   .blogpost-thumb h4
   {
     width: max-content;
-  }
-
-  .blogpost-thumb h4
-  {
     color: #d69bdf;
     background: none;
   }
@@ -584,3 +694,21 @@ body {
     text-decoration: none;
     color: white;
   }
+
+  .iframe-container {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding-top: 56.25%; /* 16:9 Aspect Ratio (divide 9 by 16 = 0.5625) */
+}
+
+/* Then style the iframe to fit in the container div with full height and width */
+.responsive-iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+}
